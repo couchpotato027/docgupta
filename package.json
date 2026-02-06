@@ -1,0 +1,16 @@
+{
+  "name": "dr-gupta-dental-care",
+  "version": "1.0.0",
+  "description": "Dr. Gupta's Shri Ram Dental Care website",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.4.21"
+  }
+}
